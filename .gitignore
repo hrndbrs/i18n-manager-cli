@@ -1,0 +1,73 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build output
+bin/
+dist/
+build/
+
+# Coverage reports
+*.out
+coverage.out
+coverage.html
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency directories (rarely used with Go modules)
+vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+.envrc
+
+# IDEs and editors
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Generated files
+*.generated.go
+
+# Air (live reload)
+.air.toml
+
+# Delve debugger
+__debug_bin
+
+# Test cache
+.coverprofile
+
+# Local configuration
+config.local.*
+local.*
